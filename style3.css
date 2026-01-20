@@ -1,0 +1,38 @@
+body{
+    background-color: bisque;
+}
+#par1{
+    color: blue;
+    background-color: antiquewhite;
+    font-size: 26px;
+    padding-bottom: 26px;
+}
+#par2{
+    background-color: blueviolet;
+    font-size: 30px;
+    color: chartreuse;
+    padding: 10px;
+    text-align: end;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+#par3{
+    font-style: italic;
+    color: rgb(73, 64, 66);
+    font-weight: 400;
+    background-color: fuchsia;
+    padding: 50px;
+    font-size: 25px;
+}
+.myparagraph{
+    color: darkgrey;
+    font-size: 24px;
+    background-color: indigo;
+    padding: 13px;
+}
+.mydivisions{
+    color: white
+    font size 30px;
+    background-color: dimgray;
+    letter-spacing: 3px;
+}
